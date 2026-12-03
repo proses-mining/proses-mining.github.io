@@ -19,7 +19,7 @@ Project akhir mata kuliah Process Mining / RPA, Kelompok 4 (Topik: Keuangan).
 
 Proses pengajuan pinjaman sering mengalami pengulangan kerja (*rework*) yang panjang: tindak lanjut dokumen tidak lengkap, pemeriksaan indikasi *fraud*, validasi pengajuan, dan revisi penawaran berulang. Pendekatan *early rejection* konvensional memang mempercepat proses, tetapi berisiko menolak nasabah yang sebenarnya layak.
 
-Project ini mengusulkan **intervensi dini terkategori berbasis biaya**. Pada 10 event awal sebuah kasus, sistem memprediksi kelas risikonya, lalu mengarahkannya ke salah satu dari 7 rute keputusan yang disimulasikan sebagai orkestrasi RPA. Jadi keputusannya tidak hanya terima/tolak.
+Project ini mengusulkan **intervensi dini terkategori berbasis biaya**. Pada 10 event awal sebuah kasus, sistem memprediksi kelas risiko, lalu mengarahkannya ke salah satu dari 7 rute keputusan yang disimulasikan sebagai orkestrasi RPA. Jadi keputusannya tidak hanya terima/tolak.
 
 ### Alur proses bisnis (SOP)
 
@@ -118,7 +118,7 @@ Random Forest dipilih berdasarkan ROC-AUC dan Macro F1 pada data validasi.
 
 ## ▶️ Cara Menjalankan
 
-Cara paling mudah adalah membuka notebook di **Google Colab**, lalu menjalankan semua sel berurutan (Runtime → Run all). Dataset akan terunduh otomatis.
+buka **Google Colab**, lalu jalankan semua sel berurutan (Runtime → Run all). Dataset akan terunduh otomatis.
 
 Untuk menjalankan di komputer sendiri:
 
@@ -129,7 +129,6 @@ pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
 
-Mengunduh dataset lewat `kagglehub` mungkin membutuhkan login Kaggle.
 
 ## 📚 Referensi
 

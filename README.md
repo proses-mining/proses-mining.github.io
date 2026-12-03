@@ -1,15 +1,11 @@
 Categorized Early Intervention pada Proses Kredit Bank (BPI Challenge 2017)
-
 Project akhir mata kuliah Process Mining / Robotic Process Automation – Kelompok 4.
-
-🌐 Website: [isi link github.io] 📓 Notebook: notebooks/Kelompok_4_Loan_Categorized_Early_Intervention_finalV2.ipynb
-
+🌐 Website: [isi link github.io]
+📓 Notebook: `notebooks/Kelompok_4_Loan_Categorized_Early_Intervention_finalV2.ipynb`
+---
 📌 Latar Belakang
-
 Proses pengajuan kredit di bank sering memakan waktu lama karena banyak kasus harus melewati rework (dokumen kurang, revisi nominal pinjaman) atau baru ditolak di akhir proses. Pendekatan early rejection memang mempercepat proses, tapi banyak nasabah yang sebenarnya layak ikut tertolak.
-
 Project ini mengusulkan Categorized Early Intervention: setelah beberapa event awal sebuah kasus (prefix k = 10), sistem memprediksi kategori kasus lalu mengarahkannya ke salah satu dari 7 rute keputusan, tidak hanya terima/tolak.
-
 📊 Dataset
 BPI Challenge 2017: event log proses aplikasi kredit dari sebuah lembaga keuangan di Belanda.
 Sumber: 4TU.ResearchData / Kaggle.
@@ -27,29 +23,28 @@ Skenario	Cycle Time	Saved Conversion	False Alarm STP
 As-Is	[isi]	100%	–
 Early Rejection	[isi]	[isi]	[isi]
 Categorized RPA	[isi]	[isi]	[isi]
-
-Isi angka dari output notebook versi terakhir.
-
+> Isi angka dari output notebook versi terakhir.
 ⚠️ Keterbatasan
 Atribut DTI, pendapatan, dan kelengkapan dokumen tidak ada di BPIC 2017, sehingga merupakan data simulasi.
 Faktor pengurangan waktu akibat RPA merupakan asumsi peneliti.
 Performa model klasifikasi masih moderat (lihat notebook untuk metrik lengkap).
 📁 Struktur Repository
+```
 ├── README.md
 ├── index.html            # halaman website (GitHub Pages)
 ├── notebooks/            # notebook analisis
 ├── images/               # grafik hasil
 ├── app.py                # demo Gradio (opsional)
 └── requirements.txt      # daftar library
+```
 ▶️ Cara Menjalankan
-bash
+```bash
 git clone https://github.com/[owner]/[nama-repo].git
 cd [nama-repo]
 pip install -r requirements.txt
 jupyter notebook notebooks/
-
+```
 Atau buka notebook langsung di Google Colab.
-
 👥 Anggota Kelompok 4
 Nama	NIM	Peran
 [nama]	[NIM]	Repository & README
